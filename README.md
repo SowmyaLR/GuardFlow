@@ -1203,3 +1203,28 @@ prompt-attack detection
 ```
 
 easy to compose, local-first, observable, and practical for production Python applications.
+
+## Independent Community Evaluation
+
+GuardFlow has been independently evaluated by [John6666](https://discuss.huggingface.co/u/john6666), a member of the Hugging Face community, using the publicly available SDK and the NotInject benchmark.
+
+The evaluation covered prompt-injection classification, benign-input acceptance, guard composition, inference latency, dependency compatibility and restricted-network execution.
+
+### Evaluation Highlights
+
+| Evaluation | Result |
+|---|---:|
+| Selected SDK tests | 26 passed |
+| NotInject samples evaluated | 339/339 |
+| Benign acceptance rate | 60.2% |
+| Benign block rate | 39.8% |
+| NotInject execution errors | 0 |
+| Median warm classifier latency (Tesla T4) | 25.70 ms |
+| P95 warm classifier latency (Tesla T4) | 39.30 ms |
+
+The findings provide an independent baseline for future improvements in detection quality, contextual false positives and runtime reliability.
+
+- [Detailed Evaluation Benchmark](benchmarks/results/EVALUATION_BENCHMARK.md)
+- [Original Hugging Face Community Review](https://discuss.huggingface.co/t/guardflow-an-open-source-python-sdk-for-llm-input-guardrails/192553/2)
+
+We appreciate community-led testing, reproducible evaluations and constructive technical feedback.

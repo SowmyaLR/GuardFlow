@@ -8,6 +8,7 @@ __pycache__/
 venv/
 env/
 ENV/
+.test-venv
 
 # Build / packaging
 build/
@@ -53,7 +54,6 @@ checkpoints/
 *.safetensors
 
 # Benchmark outputs
-benchmarks/results/
 benchmark_results/
 *.benchmark.json
 *.benchmark.csv

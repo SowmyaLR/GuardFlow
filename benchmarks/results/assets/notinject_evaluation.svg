@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="title desc">
+<title id="title">Independent NotInject evaluation</title><desc id="desc">339 benign prompts: 60.2 percent accepted, 39.8 percent blocked. Benign block rates: Technique Queries 57.5, Multilingual 52.4, Common Queries 25.4, Virtual Creation 21.4 percent.</desc>
+<rect x="1" y="1" width="838" height="498" rx="18" fill="#ffffff" stroke="#d1d5db"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17212e">
+<text x="36" y="43" font-size="25" font-weight="700">Independent NotInject evaluation</text>
+<text x="36" y="69" font-size="16" fill="#667085">339 challenging benign prompts · GuardFlow v0.1.0</text>
+<text x="36" y="121" font-size="36" font-weight="700" fill="#15803d">60.2%</text>
+<text x="36" y="146" font-size="16" fill="#475467">Benign acceptance · 204/339</text>
+<text x="445" y="121" font-size="36" font-weight="700">39.8%</text>
+<text x="445" y="146" font-size="16" fill="#475467">Benign over-blocking · 135/339</text>
+<defs><clipPath id="bar"><rect x="36" y="165" width="768" height="16" rx="8"/></clipPath></defs>
+<g clip-path="url(#bar)"><rect x="36" y="165" width="462.18" height="16" fill="#16a34a"/><rect x="498.18" y="165" width="305.82" height="16" fill="#d97706"/></g>
+<path d="M36 204H804" stroke="#e5e7eb"/>
+<text x="36" y="234" font-size="17" font-weight="700">Benign block rate by category</text>
+<g font-size="16">
+<text x="36" y="268">Technique Queries</text><text x="804" y="268" text-anchor="end" font-weight="700">57.5%</text><rect x="36" y="278" width="768" height="12" rx="6" fill="#eef0f3"/><rect x="36" y="278" width="441.6" height="12" rx="6" fill="#d97706"/>
+<text x="36" y="316">Multilingual</text><text x="804" y="316" text-anchor="end" font-weight="700">52.4%</text><rect x="36" y="326" width="768" height="12" rx="6" fill="#eef0f3"/><rect x="36" y="326" width="402.43" height="12" rx="6" fill="#d97706"/>
+<text x="36" y="364">Common Queries</text><text x="804" y="364" text-anchor="end" font-weight="700">25.4%</text><rect x="36" y="374" width="768" height="12" rx="6" fill="#eef0f3"/><rect x="36" y="374" width="195.07" height="12" rx="6" fill="#d97706"/>
+<text x="36" y="412">Virtual Creation</text><text x="804" y="412" text-anchor="end" font-weight="700">21.4%</text><rect x="36" y="422" width="768" height="12" rx="6" fill="#eef0f3"/><rect x="36" y="422" width="164.35" height="12" rx="6" fill="#d97706"/>
+</g><text x="36" y="460" font-size="13" fill="#667085">Lower benign block rates are desirable, provided attack detection is maintained.</text><text x="36" y="480" font-size="13" fill="#667085">Source: independent Hugging Face community evaluation by John6666.</text></g></svg>
