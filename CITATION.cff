@@ -1,0 +1,12 @@
+cff-version: "1.2.0"
+message: "If you use GuardFlow in your research, please cite this software."
+type: software
+title: GuardFlow
+authors:
+  - given-names: Sowmya
+    family-names: LR
+version: "0.1.0"
+date-released: "2026-11-15"
+license: Apache-2.0
+repository-code: "https://github.com/SowmyaLR/GuardFlow"
+url: "https://pypi.org/project/guardflow/0.1.0/"
