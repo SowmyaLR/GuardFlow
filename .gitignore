@@ -9,6 +9,7 @@ venv/
 env/
 ENV/
 .test-venv
+.venv-release
 
 # Build / packaging
 build/
